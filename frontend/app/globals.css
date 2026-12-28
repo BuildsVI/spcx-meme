@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    color-scheme: dark;
+}
+
+html, body {
+    background-color: theme(colors.bg.DEFAULT);
+    color: theme(colors.fg.DEFAULT);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+}
+
+* {
+    border-color: theme(colors.bg.border);
+}
+
+.tabular {
+    font-variant-numeric: tabular-nums;
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, theme(colors.fg.DEFAULT) 0%, theme(colors.fg.accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-glow {
+    background: radial-gradient(ellipse 900px 520px at center top, rgba(163, 230, 53, 0.16), transparent 68%);
+    filter: blur(8px);
+}
+
+.hero-grid {
+    background-image:
+        linear-gradient(to right, #101013 1px, transparent 1px),
+        linear-gradient(to bottom, #101013 1px, transparent 1px);
+    background-size: 46px 46px;
+    -webkit-mask-image: radial-gradient(ellipse at center, black 0%, transparent 70%);
+    mask-image: radial-gradient(ellipse at center, black 0%, transparent 70%);
+    opacity: 0.6;
+}
+
+.banner-glow {
+    background: radial-gradient(ellipse 600px 300px at top right, rgba(163, 230, 53, 0.12), transparent 70%);
+}
+
+.cta-glow {
+    background: radial-gradient(ellipse 700px 300px at center bottom, rgba(163, 230, 53, 0.1), transparent 70%);
+}
+
+.logo-glow {
+    box-shadow: 0 0 18px rgba(163, 230, 53, 0.45);
+}
+
+.nav-bg {
+    background: rgba(10, 10, 11, 0.72);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+.chart-grad-start { stop-color: #a3e635; stop-opacity: 0.28; }
+.chart-grad-end { stop-color: #a3e635; stop-opacity: 0; }
+
+.hairline { border-top: 1px solid theme(colors.bg.hairline); }
+
+section[id] { scroll-margin-top: 80px; }

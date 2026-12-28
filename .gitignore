@@ -1,0 +1,43 @@
+# Secrets — never commit
+.env
+.env.deploy
+.env.local
+.env.production
+**/config.json
+*.key
+*.pem
+
+# Foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/lib/
+
+# Node
+node_modules/
+dist/
+.next/
+.turbo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Terraform state — the project lead-only, contains key UUIDs
+infra/terraform/.terraform/
+infra/terraform/terraform.tfstate
+infra/terraform/terraform.tfstate.backup
+infra/terraform/*.tfvars
+infra/terraform/.terraform.lock.hcl
+
+# Telemetry data (runtime)
+var/lib/spcx-executor/

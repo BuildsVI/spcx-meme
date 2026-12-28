@@ -1,0 +1,56 @@
+{
+  "env": "testnet",
+  "aws": {
+    "region": "us-east-1",
+    "kmsMasterKeyId": "arn:aws:kms:us-east-1:111111111111:key/00000000-0000-0000-0000-000000000001",
+    "kmsAgentKeyId": "arn:aws:kms:us-east-1:111111111111:key/00000000-0000-0000-0000-000000000002",
+    "kmsKeeperKeyId": "arn:aws:kms:us-east-1:111111111111:key/00000000-0000-0000-0000-000000000003"
+  },
+  "rpc": {
+    "mainnetRpcUrl": "https://eth.llamarpc.com",
+    "flashbotsRpcUrl": "https://rpc.flashbots.net/fast",
+    "arbitrumRpcUrl": "https://arb1.arbitrum.io/rpc"
+  },
+  "contracts": {
+    "spcxToken": "0x0000000000000000000000000000000000000000",
+    "treasuryRouter": "0x0000000000000000000000000000000000000000",
+    "distributor": "0x0000000000000000000000000000000000000000",
+    "uniV2Router": "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D",
+    "uniV2Pair": "0x0000000000000000000000000000000000000000",
+    "weth": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "usdc": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "cctpTokenMessenger": "0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d",
+    "cctpMessageTransmitterArb": "0x81D40F21F12A8F0E3252Bccb954D722d4c464B64",
+    "arbUsdc": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+    "hyperliquidBridge2": "0x2df1c51e09aecf9cacb7bc98cb1742757f163df7"
+  },
+  "hyperliquid": {
+    "symbol": "SPCX",
+    "targetLeverage": 5,
+    "stopLossPct": 0.10,
+    "tpLadder": [
+      { "pct": 0.20, "fraction": 0.25 },
+      { "pct": 0.40, "fraction": 0.25 }
+    ],
+    "slippageBpsOpen": 50,
+    "slippageBpsClose": 75,
+    "maxOracleDivergenceBps": 500,
+    "minScaleUpUsdc": 100,
+    "bufferFraction": 0.10
+  },
+  "keeper": {
+    "pollIntervalMs": 300000,
+    "tokenSweepThreshold": "1000000000000000000000000"
+  },
+  "bridge": {
+    "circleApiBase": "https://iris-api.circle.com"
+  },
+  "polygon": {
+    "apiKey": "REPLACE_WITH_POLYGON_KEY",
+    "spcxSymbol": "SPCX"
+  },
+  "telemetry": {
+    "dir": "/var/lib/spcx-executor/telemetry",
+    "port": 8080
+  }
+}
